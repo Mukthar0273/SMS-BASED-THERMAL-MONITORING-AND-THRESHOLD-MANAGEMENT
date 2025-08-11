@@ -1,0 +1,2 @@
+# SMS-BASED-THERMAL-MONITORING-AND-THRESHOLD-MANAGEMENT
+This project focuses on the development of a real-time temperature monitoring and control system with SMS-based interaction. It is designed to provide continuous surveillance of temperature-sensitive environments such as industrial facilities, cold storage, and server rooms, while allowing remote configuration and alerting via mobile communication.

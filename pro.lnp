@@ -1,0 +1,4 @@
+--cpu ARM7TDMI "startup.o" "adc.o" "delay.o" "lcd.o" "pro_main.o" "uart_read.o" "uart_int.o" "spi_eeprom.o" "spi.o" "gsm_initdummy.o" --strict --scatter "pro.sct" 
+--autoat --summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\pro.map" -o "pro.axf"

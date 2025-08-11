@@ -1,0 +1,12 @@
+pro_main.o: pro_main.c
+pro_main.o: C:\KeilARM\ARM\INC\Philips\lpc214x.h
+pro_main.o: C:\KeilARM\ARM\RV31\INC\stdlib.h
+pro_main.o: C:\KeilARM\ARM\RV31\INC\string.h
+pro_main.o: types.h
+pro_main.o: lcd.h
+pro_main.o: spi.h
+pro_main.o: spi_eeprom.h
+pro_main.o: delay.h
+pro_main.o: adc.h
+pro_main.o: gsm.h
+pro_main.o: uart0.h
